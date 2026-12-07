@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-consent?style=flat-square)](LICENSE.md)
+
 LGPD consent (art. 7, I and art. 8) for [Laravel for Rust](https://laravel.com/rust): an append-only consent ledger per purpose and terms version, a `POST lgpd/consent` endpoint for cookie banners that records a logged-in user's or a visitor's choice, and claiming a visitor's choices when they log in. The ledger is the [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) engine's; purposes are declared on [laravel-rust-lgpd](https://github.com/jeffersongoncalves/laravel-rust-lgpd).
 
 Rust port of [jeffersongoncalves/laravel-lgpd-consent](https://github.com/jeffersongoncalves/laravel-lgpd-consent).
