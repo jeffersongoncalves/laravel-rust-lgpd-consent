@@ -16,8 +16,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-consent](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
-laravel-rust-lgpd-consent = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd-consent = "0.1"
 ```
 
 ```rust

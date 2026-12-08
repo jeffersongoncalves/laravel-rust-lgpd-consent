@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-lgpd-consent"
+name = "jeffersongoncalves-laravel-rust-lgpd-consent"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,13 +8,16 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent"
 keywords = ["laravel", "lgpd", "consent", "privacy", "cookies"]
 
+[lib]
+name = "laravel_rust_lgpd_consent"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [dev-dependencies]
-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
+jeffersongoncalves-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
